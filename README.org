@@ -9,3 +9,5 @@
 - Library support: the =node.script= needs =ws= so that it can connect to the Shadow server. Everything else should be managed by Shadow.
 - Launch the Shadow server first (=bb watch-app=) before starting the Node process.
 - Don't do a device freeze on that =.amxd=: I have no idea what will happen.
+- [ ] *TODO*: there's nothing alongside =app.js= in the Shadow folder: investigate where it's finding Clojure support, Google Closure and our code.
+- [ ] *TODO*: investigate all the ramifications of opening/closing the M4L device in Max - this is the network client so it should survive the change of context, but will probably reset to the app in its file state rather than anything evaluated dynamically (including anything in a scratch file).

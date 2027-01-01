@@ -1,4 +1,4 @@
-(ns net.cassiel.algo-2025.tools
+(ns net.cassiel.atomic-gardens.tools
   (:require-macros [cljs.core.async.macros :refer [go]])
   (:require [cljs.core.async :as async :refer [put! chan <! >!]]))
 

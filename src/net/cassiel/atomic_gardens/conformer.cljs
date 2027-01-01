@@ -1,4 +1,4 @@
-(ns net.cassiel.algo-2025.conformer
+(ns net.cassiel.atomic-gardens.conformer
   (:require [clojure.spec.alpha :as s]))
 
 (defn debug [tag x]

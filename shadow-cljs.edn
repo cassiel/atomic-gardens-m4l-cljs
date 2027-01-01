@@ -1,9 +1,13 @@
 {:source-paths ["src"]
 
- :dependencies [[binaryage/oops "0.7.2"]
+ :dependencies [[com.stuartsierra/component "1.2.0"]
+                [net.cassiel/lifecycle "0.1.0-SNAPSHOT"]
+                [binaryage/oops "0.7.2"]
                 [cider/cider-nrepl "0.64.1"]]
 
  :builds {:app {:target    :node-script
                 :output-to "target/app.js"
-                :main      net.cassiel.algo-2025.core/main
-                :devtools  {:autoload true}}}}
+                :main      net.cassiel.atomic-gardens.core/main
+                :devtools  {:before-load net.cassiel.atomic-gardens.core/stop
+                            :after-load  net.cassiel.atomic-gardens.core/start
+                            :autoload    true}}}}
