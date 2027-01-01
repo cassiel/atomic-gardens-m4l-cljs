@@ -1,0 +1,11 @@
+-*- mode: org; mode: visual-line; -*-
+#+STARTUP: indent
+
+* atomic-gardens-m4l-cljs
+** Journal
+*** 2027-01-01
+
+- Setup: the =.amxd= in Live needs a =.js= file in the same directory which symlinks to =target/app.js= in this project. Otherwise, the Live project can go anywhere (without reason).
+- Library support: the =node.script= needs =ws= so that it can connect to the Shadow server. Everything else should be managed by Shadow.
+- Launch the Shadow server first (=bb watch-app=) before starting the Node process.
+- Don't do a device freeze on that =.amxd=: I have no idea what will happen.
